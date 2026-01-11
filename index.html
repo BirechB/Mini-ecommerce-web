@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kenyan Household Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🇰🇪 Nyumbani Household Store</h1>
+  <p>Affordable Kenyan Essentials</p>
+</header>
+
+<section class="products">
+
+  <div class="product">
+    <img src="./Images/cooking oil.webp">
+    <h3>Cooking Oil (2L)</h3>
+    <p class="price">KES 650</p>
+    <button onclick="addToCart('Cooking Oil (2L)', 650)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="./Images/maize flour.webp">
+    <h3>Maize Flour (2kg)</h3>
+    <p class="price">KES 230</p>
+    <button onclick="addToCart('Maize Flour (2kg)', 230)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="./Images/Sugar 1kg.webp">
+    <h3>Sugar (1kg)</h3>
+    <p class="price">KES 180</p>
+    <button onclick="addToCart('Sugar (1kg)', 180)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="./Images/Washing Powder.webp">
+    <h3>Washing Powder</h3>
+    <p class="price">KES 450</p>
+    <button onclick="addToCart('Washing Powder', 450)">Add to Cart</button>
+  </div>
+
+</section>
+
+<section class="cart-section">
+  <h2>🛒 Your Cart</h2>
+
+  <ul id="cart"></ul>
+
+  <h3>Total: <span>KES <span id="total">0</span></span></h3>
+
+  <div class="cart-buttons">
+    <button class="clear" onclick="clearCart()">Clear Cart</button>
+    <button class="checkout" onclick="showPayment()">Proceed to Payment</button>
+  </div>
+</section>
+
+<section id="payment" class="payment hidden">
+  <h2>📱 M-Pesa Checkout (Demo)</h2>
+  <input type="text" placeholder="07XXXXXXXX">
+  <button onclick="pay()">Pay Now</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
